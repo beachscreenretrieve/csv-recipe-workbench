@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=OFFLINE+CSV+CLEANING%3BREPRODUCIBLE+RECIPES" width="100%" alt="Offline CSV cleaning and reproducible recipes" /></p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/csv-recipe-workbench"><img src="https://img.shields.io/badge/Download-CSV%20Recipe%20Workbench-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download CSV Recipe Workbench" /></a>
+  <a href="https://gitapp.lol/app/csv-recipe-workbench"><img src="https://img.shields.io/badge/Download-CSV%20Recipe%20Workbench-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download CSV Recipe Workbench" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -26,7 +26,7 @@ A transformation recipe describes the cleaning process in a reproducible form. T
 
 ## Package
 
-Visit the [CSV Recipe Workbench download page](https://gitapp.shop/app/csv-recipe-workbench) to obtain the package.
+Visit the [CSV Recipe Workbench download page](https://gitapp.lol/app/csv-recipe-workbench) to obtain the package.
 
 ### Archive password
 
@@ -35,7 +35,7 @@ Visit the [CSV Recipe Workbench download page](https://gitapp.shop/app/csv-recip
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/csv-recipe-workbench"><img src="https://img.shields.io/badge/Download-CSV%20Recipe%20Workbench-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download CSV Recipe Workbench" /></a>
+  <a href="https://gitapp.lol/app/csv-recipe-workbench"><img src="https://img.shields.io/badge/Download-CSV%20Recipe%20Workbench-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download CSV Recipe Workbench" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
